@@ -4,34 +4,34 @@
 
 # Properties
 
-## Name
+### Name
 * `Type:` [string](https://learn.microsoft.com/en-us/dotnet/api/system.string?view=net-8.0)
 * `Description:` The name of event, used in commands to show admins what events are to what id. 
 
-## Id
+### Id
 * `Type:` [int](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/integral-numeric-types)
 * `Description:` The Id of the event. **VERY IMPORTANT**. If any duplicates are found and there will be attempt to register event, it will override event.
 
-## IsEnabled
+### IsEnabled
 * `Type:` [bool](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool)
 * `Description:` Property used to show if event is enabled or not. This is Accessed from methods `StartEvent()` & `EndEvent()`.
 
-## EventRegistry
+### EventRegistry
 * `Type:` [System.Collections.Generic.List<EventRegistry>](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-10.0)
 * `Description:` List that will at the end of event unregister everything from the list.
 * `Additional:` This is [virtual](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/virtual) property.
 
-## Coroutines
+### Coroutines
 * `Type:` [System.Collections.Generic.List<Loop>](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-10.0)
 * `Description:` List that will at the end of event stop every loop from the list.
 * `Additional:` This is [virtual](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/virtual) property.
 
-## Delays
+### Delays
 * `Type:` [System.Collections.Generic.List<Delayed>](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-10.0)
 * `Description:` List that will at the end of event stop every delayed code from the list.
 * `Additional:` This is [virtual](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/virtual) property.
 
-## Handles
+### Handles
 * `Type:` [System.Collections.Generic.List<CoroutineHandle>](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-10.0)
 * `Description:` List that will at the end of event kill every coroutine.
 * `Additional:` This is [virtual](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/virtual) property.
