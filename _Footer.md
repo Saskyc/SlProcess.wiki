@@ -1,1 +1,2 @@
-[![discord](https://cdn.logojoy.com/wp-content/uploads/20210422095037/discord-mascot.png)](https://discord.gg/CRqPfXk4GC)
+# Saskyc Plugins
+[![discord](https://i.pcmag.com/imagery/reviews/03hARBIw3QcYYxR6UAAc3f8-1.fit_lim.size_1050x591.v1634847928.png)](https://discord.gg/CRqPfXk4GC)
