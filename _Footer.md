@@ -1,1 +1,1 @@
-![discord](https://static.vecteezy.com/system/resources/previews/006/892/625/non_2x/discord-logo-icon-editorial-free-vector.jpg)
+[![discord](https://cdn.logojoy.com/wp-content/uploads/20210422095037/discord-mascot.png)](https://discord.gg/CRqPfXk4GC)
