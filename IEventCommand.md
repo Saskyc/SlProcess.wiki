@@ -5,6 +5,7 @@
 # Methods
 ### Execute
 `Returns:` [string](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/strings/)
+
 `Arguments:` [Exiled.API.Features.Player](https://github.com/ExMod-Team/EXILED/blob/master/EXILED/Exiled.API/Features/Player.cs), [System.Collections.Generic.List<string>](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-10.0)
 `Description:` Method used when command is executed. `System.Collections.Generic.List<string>` index `0` is always present. String returned represents message received by admin of the server, additionally to this instead of having another out argument for bool, you return !messeage if command was falsely executed and without ! if sucsessfully.
 `Implementations:` [Bases.cs](https://github.com/Saskyc/VeryEpicEventPlugin/blob/master/VeryEpicEventPlugin/Events/Bases.cs)
