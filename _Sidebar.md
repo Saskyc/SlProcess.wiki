@@ -1,1 +1,1 @@
-A
+# [Interfaces](https://github.com/Saskyc/VeryEpicEventPlugin/wiki/Interfaces)
