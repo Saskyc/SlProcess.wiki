@@ -1,6 +1,6 @@
 # Information
-`Type:` [Class](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes)
-`Description:` The core class of this whole project. Provides way to register events and what to do when they're playing/are stopped.
+* `Type:` [Class](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes)
+* `Description:` The core class of this whole project. Provides way to register events and what to do when they're playing/are stopped.
 
 # Properties
 
@@ -41,18 +41,18 @@
 ### Start
 * `Returns:` [void](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/void)
 * `Arguments:` X
-* `Description:` Method used for override when SlEvent is inherited. Will be executed when event is started.
+* `Description:` Method designed to be overriden when SlEvent is inherited. Will be executed when event is *started*.
 * `Additional:` This is [virtual](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/virtual) method.
 
 ### End
 * `Returns:` [void](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/void)
 * `Arguments:` X
-* `Description:` Method used for override when SlEvent is inherited. Will be executed when event is ended.
+* `Description:` Method designed to be overriden when SlEvent is inherited. Will be executed when event is *ended*.
 * `Additional:` This is [virtual](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/virtual) method.
 
 ### RegisterAll
 * `Returns:` [void](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/void)
-* `Arguments:` [System.Reflection.Assembly][https://learn.microsoft.com/en-us/dotnet/api/system.reflection.assembly?view=net-10.0] **(Optional)**
+* `Arguments:` [System.Reflection.Assembly](https://learn.microsoft.com/en-us/dotnet/api/system.reflection.assembly?view=net-10.0) **(Optional)**
 * `Description:` Method that will look through all types located in assembly. When it will find one inheriting from SlEvnet it will register into dictionary. If you won't specify assembly in arguments it will look through the assembly that called the method (not executed).
 * `Additional:` This is [static](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/static) method.
 
