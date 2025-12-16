@@ -1,0 +1,3 @@
+Welcome to Default page. If I have not created documentation for object/wrapper/enums/events or other you will be forwarded here.
+
+The thing you clicked at does not have documentation yet. If you click at the same thing and it has documentation, or it has been long time not implemented (like month) you can very much @saskyc for me to see and fix this. **It might just be my mistake forgetting place where I have had put this link.**
