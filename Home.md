@@ -1,1 +1,2 @@
-Welcome to the VeryEpicEventPlugin wiki!
+<h1 align="center">Welcome to the SlProcess wiki!</a>
+SlProcess is library formed around things I (saskyc) found difficult to implement naturally, some classes are created as wrappers to just exist if someone needs to use those. There's easy implementation for everything in this project, while it may not be the most normal to use or looking you should still get pretty good image of how X thing works and how others will.
